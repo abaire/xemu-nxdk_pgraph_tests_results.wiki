@@ -1,23 +1,23 @@
 # Results - Surface clip
 
-![x16y8_w512h384.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface clip/x16y8_w512h384.png)
+![x16y8_w512h384.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple%20M3%20Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface%20clip/x16y8_w512h384.png)
 
-![x0y0_w0h0.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface clip/x0y0_w0h0.png)
+![x0y0_w0h0.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple%20M3%20Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface%20clip/x0y0_w0h0.png)
 
-![rt_x16y8_w512h384.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface clip/rt_x16y8_w512h384.png)
+![rt_x16y8_w512h384.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple%20M3%20Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface%20clip/rt_x16y8_w512h384.png)
 
-![rt_x0y0_w0h0.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface clip/rt_x0y0_w0h0.png)
+![rt_x0y0_w0h0.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple%20M3%20Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface%20clip/rt_x0y0_w0h0.png)
 
-![x0y0_w640h480.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface clip/x0y0_w640h480.png)
+![x0y0_w640h480.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple%20M3%20Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface%20clip/x0y0_w640h480.png)
 
-![x0y0_w512h384.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface clip/x0y0_w512h384.png)
+![x0y0_w512h384.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple%20M3%20Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface%20clip/x0y0_w512h384.png)
 
-![rt_x8y16_w632h464.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface clip/rt_x8y16_w632h464.png)
+![rt_x8y16_w632h464.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple%20M3%20Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface%20clip/rt_x8y16_w632h464.png)
 
-![rt_x0y0_w512h384.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface clip/rt_x0y0_w512h384.png)
+![rt_x0y0_w512h384.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple%20M3%20Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface%20clip/rt_x0y0_w512h384.png)
 
-![x8y16_w632h464.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface clip/x8y16_w632h464.png)
+![x8y16_w632h464.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple%20M3%20Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface%20clip/x8y16_w632h464.png)
 
-![XemuBug420.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface clip/XemuBug420.png)
+![XemuBug420.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple%20M3%20Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface%20clip/XemuBug420.png)
 
-![rt_x0y0_w640h480.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface clip/rt_x0y0_w640h480.png)
+![rt_x0y0_w640h480.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/results/Darwin_arm64/gl_Apple_Apple%20M3%20Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Surface%20clip/rt_x0y0_w640h480.png)
