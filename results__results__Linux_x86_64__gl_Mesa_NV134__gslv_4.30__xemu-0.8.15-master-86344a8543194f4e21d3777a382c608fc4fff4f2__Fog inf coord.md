@@ -1,0 +1,13 @@
+# Results - Fog inf coord
+
+![AFF-exp2_abs-planar.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Fog inf coord/AFF-exp2_abs-planar.png)
+
+![AFF-exp2-planar.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Fog inf coord/AFF-exp2-planar.png)
+
+![AFF-exp_abs-planar.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Fog inf coord/AFF-exp_abs-planar.png)
+
+![AFF-linear-planar.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Fog inf coord/AFF-linear-planar.png)
+
+![AFF-linear_abs-planar.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Fog inf coord/AFF-linear_abs-planar.png)
+
+![AFF-exp-planar.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Fog inf coord/AFF-exp-planar.png)

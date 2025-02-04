@@ -1,0 +1,161 @@
+# Results - Depth buffer fixed function
+
+![z24_Cy_FZy_M7f8001_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZy_M7f8001_ZB.png)
+
+![z24_Cn_FZy_M7f8001_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZy_M7f8001_ZB.png)
+
+![z16_Cy_FZn_M000003_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZn_M000003_ZB.png)
+
+![z16_Cn_FZn_M00ffff.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZn_M00ffff.png)
+
+![z16_Cn_FZy_M000003.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZy_M000003.png)
+
+![z16_Cy_FZn_M000003.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZn_M000003.png)
+
+![z16_Cn_FZn_M004002_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZn_M004002_ZB.png)
+
+![z16_Cn_FZy_M004002_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZy_M004002_ZB.png)
+
+![z16_Cn_FZn_M00c000.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZn_M00c000.png)
+
+![z24_Cn_FZn_M800001.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZn_M800001.png)
+
+![z24_Cy_FZn_M000003_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZn_M000003_ZB.png)
+
+![z16_Cn_FZn_M004002.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZn_M004002.png)
+
+![z16_Cy_FZn_M004002.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZn_M004002.png)
+
+![z24_Cy_FZy_M3fc002_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZy_M3fc002_ZB.png)
+
+![z16_Cy_FZy_M00ffff_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZy_M00ffff_ZB.png)
+
+![z24_Cy_FZn_M400002.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZn_M400002.png)
+
+![z24_Cn_FZy_M000003_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZy_M000003_ZB.png)
+
+![z16_Cn_FZy_M000003_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZy_M000003_ZB.png)
+
+![z16_Cy_FZy_M008001_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZy_M008001_ZB.png)
+
+![z24_Cy_FZn_M000003.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZn_M000003.png)
+
+![z16_Cn_FZn_M008001.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZn_M008001.png)
+
+![z24_Cy_FZy_M000003_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZy_M000003_ZB.png)
+
+![z16_Cn_FZn_M008001_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZn_M008001_ZB.png)
+
+![z16_Cy_FZn_M004002_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZn_M004002_ZB.png)
+
+![z24_Cn_FZy_M3fc002_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZy_M3fc002_ZB.png)
+
+![z24_Cn_FZn_M000003.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZn_M000003.png)
+
+![z24_Cn_FZy_Mbf4000.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZy_Mbf4000.png)
+
+![z24_Cn_FZn_Mc00000.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZn_Mc00000.png)
+
+![z16_Cy_FZn_M008001.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZn_M008001.png)
+
+![z24_Cn_FZn_M000003_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZn_M000003_ZB.png)
+
+![z16_Cn_FZy_M00c000.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZy_M00c000.png)
+
+![z16_Cy_FZy_M004002.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZy_M004002.png)
+
+![z24_Cy_FZn_M400002_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZn_M400002_ZB.png)
+
+![z16_Cy_FZy_M00ffff.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZy_M00ffff.png)
+
+![z16_Cy_FZn_M00ffff.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZn_M00ffff.png)
+
+![z16_Cn_FZn_M00c000_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZn_M00c000_ZB.png)
+
+![z16_Cy_FZn_M008001_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZn_M008001_ZB.png)
+
+![z24_Cn_FZy_M000003.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZy_M000003.png)
+
+![z24_Cy_FZn_Mc00000_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZn_Mc00000_ZB.png)
+
+![z24_Cn_FZn_Mc00000_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZn_Mc00000_ZB.png)
+
+![z24_Cn_FZn_M400002.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZn_M400002.png)
+
+![z16_Cn_FZy_M008001_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZy_M008001_ZB.png)
+
+![z16_Cn_FZy_M008001.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZy_M008001.png)
+
+![z16_Cy_FZn_M00c000_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZn_M00c000_ZB.png)
+
+![z24_Cy_FZy_Mfeffff_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZy_Mfeffff_ZB.png)
+
+![z16_Cn_FZn_M000003.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZn_M000003.png)
+
+![z16_Cy_FZy_M000003_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZy_M000003_ZB.png)
+
+![z24_Cy_FZy_Mfeffff.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZy_Mfeffff.png)
+
+![z24_Cn_FZy_Mbf4000_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZy_Mbf4000_ZB.png)
+
+![z24_Cn_FZn_M800001_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZn_M800001_ZB.png)
+
+![z24_Cy_FZy_M7f8001.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZy_M7f8001.png)
+
+![z24_Cy_FZy_M3fc002.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZy_M3fc002.png)
+
+![z16_Cy_FZy_M00c000_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZy_M00c000_ZB.png)
+
+![z16_Cy_FZn_M00c000.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZn_M00c000.png)
+
+![z24_Cn_FZy_M3fc002.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZy_M3fc002.png)
+
+![z16_Cy_FZy_M000003.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZy_M000003.png)
+
+![z24_Cy_FZn_Mc00000.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZn_Mc00000.png)
+
+![z16_Cn_FZy_M00ffff_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZy_M00ffff_ZB.png)
+
+![z24_Cn_FZy_Mfeffff_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZy_Mfeffff_ZB.png)
+
+![z16_Cn_FZn_M000003_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZn_M000003_ZB.png)
+
+![z16_Cn_FZy_M00ffff.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZy_M00ffff.png)
+
+![z24_Cn_FZn_Mffffff_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZn_Mffffff_ZB.png)
+
+![z24_Cn_FZn_Mffffff.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZn_Mffffff.png)
+
+![z24_Cy_FZy_M000003.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZy_M000003.png)
+
+![z24_Cy_FZn_M800001_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZn_M800001_ZB.png)
+
+![z24_Cn_FZy_Mfeffff.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZy_Mfeffff.png)
+
+![z16_Cy_FZy_M008001.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZy_M008001.png)
+
+![z24_Cy_FZy_Mbf4000.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZy_Mbf4000.png)
+
+![z16_Cy_FZy_M00c000.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZy_M00c000.png)
+
+![z16_Cy_FZy_M004002_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZy_M004002_ZB.png)
+
+![z16_Cn_FZy_M004002.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZy_M004002.png)
+
+![z24_Cn_FZn_M400002_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZn_M400002_ZB.png)
+
+![z16_Cn_FZy_M00c000_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZy_M00c000_ZB.png)
+
+![z16_Cn_FZn_M00ffff_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cn_FZn_M00ffff_ZB.png)
+
+![z24_Cy_FZn_M800001.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZn_M800001.png)
+
+![z24_Cn_FZy_M7f8001.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cn_FZy_M7f8001.png)
+
+![z16_Cy_FZn_M00ffff_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z16_Cy_FZn_M00ffff_ZB.png)
+
+![z24_Cy_FZn_Mffffff.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZn_Mffffff.png)
+
+![z24_Cy_FZy_Mbf4000_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZy_Mbf4000_ZB.png)
+
+![z24_Cy_FZn_Mffffff_ZB.png](results/results/Darwin_arm64/gl_Apple_Apple M3 Max/gslv_4.10/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Depth buffer fixed function/z24_Cy_FZn_Mffffff_ZB.png)

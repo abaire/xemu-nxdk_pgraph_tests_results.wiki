@@ -1,0 +1,49 @@
+# Results - Material alpha
+
+![MatA_SVSpec_ABF800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVSpec_ABF800000.png)
+
+![MatA_SVSpec_A3E800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVSpec_A3E800000.png)
+
+![MatA_SVSpec_A0.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVSpec_A0.png)
+
+![MatA_SVSpec_A40000000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVSpec_A40000000.png)
+
+![MatA_SVDiffuse_A3F800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVDiffuse_A3F800000.png)
+
+![MatA_SMat_A0.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SMat_A0.png)
+
+![MatA_SVDiffuse_ABF800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVDiffuse_ABF800000.png)
+
+![MatA_SVSpec_A3F000000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVSpec_A3F000000.png)
+
+![MatA_SVSpec_A3D4CCCCD.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVSpec_A3D4CCCCD.png)
+
+![MatA_SVSpec_A3F400000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVSpec_A3F400000.png)
+
+![MatA_SMat_ABF800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SMat_ABF800000.png)
+
+![MatA_SVSpec_A3F800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVSpec_A3F800000.png)
+
+![MatA_SVDiffuse_A3E800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVDiffuse_A3E800000.png)
+
+![MatA_SVDiffuse_A40000000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVDiffuse_A40000000.png)
+
+![MatA_SVDiffuse_A3F400000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVDiffuse_A3F400000.png)
+
+![MatA_SMat_A3F000000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SMat_A3F000000.png)
+
+![MatA_SMat_A40000000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SMat_A40000000.png)
+
+![MatA_SVDiffuse_A3D4CCCCD.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVDiffuse_A3D4CCCCD.png)
+
+![MatA_SVDiffuse_A0.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVDiffuse_A0.png)
+
+![MatA_SMat_A3E800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SMat_A3E800000.png)
+
+![MatA_SMat_A3F400000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SMat_A3F400000.png)
+
+![MatA_SMat_A3D4CCCCD.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SMat_A3D4CCCCD.png)
+
+![MatA_SVDiffuse_A3F000000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SVDiffuse_A3F000000.png)
+
+![MatA_SMat_A3F800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Material alpha/MatA_SMat_A3F800000.png)

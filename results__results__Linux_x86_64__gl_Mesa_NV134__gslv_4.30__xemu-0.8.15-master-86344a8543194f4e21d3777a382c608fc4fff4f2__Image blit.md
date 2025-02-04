@@ -1,0 +1,47 @@
+# Results - Image blit
+
+![ImgBlt_BLENDAND_XRGB_B7F800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_XRGB_B7F800000.png)
+
+![ImgBlt_BLENDAND_ZRGB_B007FFFFF.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_ZRGB_B007FFFFF.png)
+
+![ImgBlt_BLENDAND_XRGB_B7FFFFFFF.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_XRGB_B7FFFFFFF.png)
+
+![ImgBlt_BLENDAND_ZRGB_B44400000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_ZRGB_B44400000.png)
+
+![ImgBlt_BLENDAND_XRGB_B8FFFFFFF.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_XRGB_B8FFFFFFF.png)
+
+![ImgBlt_BLENDAND_XRGB_B00D00000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_XRGB_B00D00000.png)
+
+![ImgBlt_BLENDAND_XRGB_B007FFFFF.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_XRGB_B007FFFFF.png)
+
+![ImgBlt_BLENDAND_XRGB_B44400000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_XRGB_B44400000.png)
+
+![ImgBlt_BLENDAND_ZRGB_B00800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_ZRGB_B00800000.png)
+
+![ImgBlt_BLENDAND_XRGB_B00000000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_XRGB_B00000000.png)
+
+![ImgBlt_BLENDAND_ZRGB_B66800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_ZRGB_B66800000.png)
+
+![ImgBlt_SRCCOPY_ARGB_B00000000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_SRCCOPY_ARGB_B00000000.png)
+
+![ImgBlt_BLENDAND_XRGB_B66800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_XRGB_B66800000.png)
+
+![ImgBlt_BLENDAND_XRGB_B03300000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_XRGB_B03300000.png)
+
+![ImgBlt_BLENDAND_ZRGB_B7F800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_ZRGB_B7F800000.png)
+
+![ImgBlt_SRCCOPY_XRGB_B00000000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_SRCCOPY_XRGB_B00000000.png)
+
+![ImgBlt_BLENDAND_ZRGB_B03300000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_ZRGB_B03300000.png)
+
+![ImgBlt_BLENDAND_XRGB_B444FFFFF.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_XRGB_B444FFFFF.png)
+
+![ImgBlt_BLENDAND_ZRGB_B444FFFFF.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_ZRGB_B444FFFFF.png)
+
+![ImgBlt_BLENDAND_XRGB_B00800000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_XRGB_B00800000.png)
+
+![ImgBlt_BLENDAND_ZRGB_B00D00000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_ZRGB_B00D00000.png)
+
+![ImgBlt_SRCCOPY_ZRGB_B00000000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_SRCCOPY_ZRGB_B00000000.png)
+
+![ImgBlt_BLENDAND_XRGB_B80000000.png](results/results/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Image blit/ImgBlt_BLENDAND_XRGB_B80000000.png)
