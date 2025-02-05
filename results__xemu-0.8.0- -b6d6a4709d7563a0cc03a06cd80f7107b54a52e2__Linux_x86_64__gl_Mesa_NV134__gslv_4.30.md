@@ -119,3 +119,27 @@ xemu-v0.8.0-x86_64.AppImage: ../hw/xbox/nv2a/pgraph/gl/surface.c:538: pgraph_gl_
 xemu-v0.8.0-x86_64.AppImage: ../hw/xbox/nv2a/pgraph/gl/display.c:392: pgraph_gl_sync: Assertion `glGetError() == GL_NO_ERROR' failed.
 
 ```
+# Comparisons
+## Xbox_Hardware
+- [[Combiner|cmp_af5fba0d32927e2cc20bc48714a6460d_Xbox_Hardware_Combiner]]
+
+- [[Fog|cmp_af5fba0d32927e2cc20bc48714a6460d_Xbox_Hardware_Fog]]
+
+- [[SetVertexData|cmp_af5fba0d32927e2cc20bc48714a6460d_Xbox_Hardware_SetVertexData]]
+
+- [[Stencil|cmp_af5fba0d32927e2cc20bc48714a6460d_Xbox_Hardware_Stencil]]
+
+- [[Texgen|cmp_af5fba0d32927e2cc20bc48714a6460d_Xbox_Hardware_Texgen]]
+
+- [[Viewport|cmp_af5fba0d32927e2cc20bc48714a6460d_Xbox_Hardware_Viewport]]
+
+- [[ZMinMaxControl|cmp_af5fba0d32927e2cc20bc48714a6460d_Xbox_Hardware_ZMinMaxControl]]
+
+### Missing results
+* Antialiasing_tests : AAOnThenOffCPUWrite
+* Antialiasing_tests : FramebufferNotModifiedBySurfaceState
+* Color_zeta_overlap : AdjacentWithAA
+* Stipple_tests : Alternating_Off
+* Stipple_tests : Border_Off
+* Stipple_tests : Zero_Off
+* Texture_signed_component_tests : txt_A8R8G8B8
