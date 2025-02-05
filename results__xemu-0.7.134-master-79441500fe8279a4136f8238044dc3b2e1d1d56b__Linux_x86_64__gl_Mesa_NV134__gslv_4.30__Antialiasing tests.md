@@ -1,0 +1,22 @@
+Results - Antialiasing tests
+===
+## AAOnThenOffCPUWrite
+![AAOnThenOffCPUWrite.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.134-master-79441500fe8279a4136f8238044dc3b2e1d1d56b/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Antialiasing%20tests/AAOnThenOffCPUWrite.png)
+## CPUWriteIgnoresSurfaceConfig
+![CPUWriteIgnoresSurfaceConfig.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.134-master-79441500fe8279a4136f8238044dc3b2e1d1d56b/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Antialiasing%20tests/CPUWriteIgnoresSurfaceConfig.png)
+## CreateSurfaceWithCenter1
+![CreateSurfaceWithCenter1.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.134-master-79441500fe8279a4136f8238044dc3b2e1d1d56b/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Antialiasing%20tests/CreateSurfaceWithCenter1.png)
+## CreateSurfaceWithCenterCorner2
+![CreateSurfaceWithCenterCorner2.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.134-master-79441500fe8279a4136f8238044dc3b2e1d1d56b/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Antialiasing%20tests/CreateSurfaceWithCenterCorner2.png)
+## CreateSurfaceWithSquareOffset4
+![CreateSurfaceWithSquareOffset4.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.134-master-79441500fe8279a4136f8238044dc3b2e1d1d56b/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Antialiasing%20tests/CreateSurfaceWithSquareOffset4.png)
+## FBSurfaceWithCenter1
+![FBSurfaceWithCenter1.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.134-master-79441500fe8279a4136f8238044dc3b2e1d1d56b/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Antialiasing%20tests/FBSurfaceWithCenter1.png)
+## FBSurfaceWithCenterCorner2
+![FBSurfaceWithCenterCorner2.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.134-master-79441500fe8279a4136f8238044dc3b2e1d1d56b/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Antialiasing%20tests/FBSurfaceWithCenterCorner2.png)
+## GPUAAWriteAfterCPUWrite
+![GPUAAWriteAfterCPUWrite.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.134-master-79441500fe8279a4136f8238044dc3b2e1d1d56b/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Antialiasing%20tests/GPUAAWriteAfterCPUWrite.png)
+## NonAACPURoundTrip
+![NonAACPURoundTrip.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.134-master-79441500fe8279a4136f8238044dc3b2e1d1d56b/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Antialiasing%20tests/NonAACPURoundTrip.png)
+## SurfaceStatesAreIndependent
+![SurfaceStatesAreIndependent.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.134-master-79441500fe8279a4136f8238044dc3b2e1d1d56b/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Antialiasing%20tests/SurfaceStatesAreIndependent.png)
