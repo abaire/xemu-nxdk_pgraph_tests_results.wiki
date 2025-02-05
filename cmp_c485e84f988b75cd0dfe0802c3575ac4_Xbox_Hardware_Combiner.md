@@ -1,0 +1,6 @@
+Diffs - Combiner vs Xbox_Hardware
+===
+## Flags-diff - 0.0029976931400597095
+![Flags-diff.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/compare-results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134%3Agslv_4.30/Xbox__Xbox__DirectX__nv2a/Combiner/Flags-diff.png)
+## Independence-diff - 0.0016226484440267086
+![Independence-diff.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/compare-results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134%3Agslv_4.30/Xbox__Xbox__DirectX__nv2a/Combiner/Independence-diff.png)

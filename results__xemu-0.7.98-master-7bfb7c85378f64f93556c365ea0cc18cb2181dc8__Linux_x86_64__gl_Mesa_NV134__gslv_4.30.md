@@ -119,3 +119,28 @@ xemu-v0.7.98-x86_64.AppImage: ../hw/xbox/nv2a/pgraph.c:995: pgraph_method: Asser
 ```
 
 ```
+# Comparisons
+## Xbox_Hardware
+- [[Combiner|cmp_c485e84f988b75cd0dfe0802c3575ac4_Xbox_Hardware_Combiner]]
+
+- [[Fog|cmp_c485e84f988b75cd0dfe0802c3575ac4_Xbox_Hardware_Fog]]
+
+- [[SetVertexData|cmp_c485e84f988b75cd0dfe0802c3575ac4_Xbox_Hardware_SetVertexData]]
+
+- [[Stencil|cmp_c485e84f988b75cd0dfe0802c3575ac4_Xbox_Hardware_Stencil]]
+
+- [[Texgen|cmp_c485e84f988b75cd0dfe0802c3575ac4_Xbox_Hardware_Texgen]]
+
+- [[Viewport|cmp_c485e84f988b75cd0dfe0802c3575ac4_Xbox_Hardware_Viewport]]
+
+- [[ZMinMaxControl|cmp_c485e84f988b75cd0dfe0802c3575ac4_Xbox_Hardware_ZMinMaxControl]]
+
+### Missing results
+* Antialiasing_tests : FramebufferNotModifiedBySurfaceState
+* Color_zeta_overlap : AdjacentWithAA
+* Color_zeta_overlap : ZetaIntoColor
+* Color_zeta_overlap : ZetaIntoColor_ZB
+* Stipple_tests : Alternating_Off
+* Stipple_tests : Border_Off
+* Stipple_tests : Zero_Off
+* Texture_signed_component_tests : txt_A8R8G8B8
