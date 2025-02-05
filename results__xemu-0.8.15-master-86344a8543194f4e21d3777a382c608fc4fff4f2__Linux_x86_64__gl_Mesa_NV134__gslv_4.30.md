@@ -119,3 +119,27 @@ GL_RENDERER: NV134
 GL_VERSION: 4.3 (Core Profile) Mesa 24.2.8-1ubuntu1~24.04.1
 GL_SHADING_LANGUAGE_VERSION: 4.30
 ```
+# Comparisons
+## Xbox_Hardware
+- [[Combiner|cmp_6f99c008fa221191d7a99b0b88b23b45_Xbox_Hardware_Combiner]]
+
+- [[Fog|cmp_6f99c008fa221191d7a99b0b88b23b45_Xbox_Hardware_Fog]]
+
+- [[SetVertexData|cmp_6f99c008fa221191d7a99b0b88b23b45_Xbox_Hardware_SetVertexData]]
+
+- [[Stencil|cmp_6f99c008fa221191d7a99b0b88b23b45_Xbox_Hardware_Stencil]]
+
+- [[Texgen|cmp_6f99c008fa221191d7a99b0b88b23b45_Xbox_Hardware_Texgen]]
+
+- [[Viewport|cmp_6f99c008fa221191d7a99b0b88b23b45_Xbox_Hardware_Viewport]]
+
+- [[ZMinMaxControl|cmp_6f99c008fa221191d7a99b0b88b23b45_Xbox_Hardware_ZMinMaxControl]]
+
+### Missing results
+* Antialiasing_tests : AAOnThenOffCPUWrite
+* Antialiasing_tests : FramebufferNotModifiedBySurfaceState
+* Color_zeta_overlap : AdjacentWithAA
+* Stipple_tests : Alternating_Off
+* Stipple_tests : Border_Off
+* Stipple_tests : Zero_Off
+* Texture_signed_component_tests : txt_A8R8G8B8
