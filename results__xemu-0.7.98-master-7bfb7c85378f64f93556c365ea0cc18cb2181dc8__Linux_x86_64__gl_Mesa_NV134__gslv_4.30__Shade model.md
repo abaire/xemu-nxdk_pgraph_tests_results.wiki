@@ -1,0 +1,290 @@
+Results - Shade model
+===
+## FixedTex_Poly_Flat_First
+![FixedTex_Poly_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_Poly_Flat_First.png)
+## FixedTex_Poly_Flat_Last
+![FixedTex_Poly_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_Poly_Flat_Last.png)
+## FixedTex_Poly_Smooth_First
+![FixedTex_Poly_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_Poly_Smooth_First.png)
+## FixedTex_Poly_Smooth_Last
+![FixedTex_Poly_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_Poly_Smooth_Last.png)
+## FixedTex_QuadStrip_Flat_First
+![FixedTex_QuadStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_QuadStrip_Flat_First.png)
+## FixedTex_QuadStrip_Flat_Last
+![FixedTex_QuadStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_QuadStrip_Flat_Last.png)
+## FixedTex_QuadStrip_Smooth_First
+![FixedTex_QuadStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_QuadStrip_Smooth_First.png)
+## FixedTex_QuadStrip_Smooth_Last
+![FixedTex_QuadStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_QuadStrip_Smooth_Last.png)
+## FixedTex_Quad_Flat_First
+![FixedTex_Quad_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_Quad_Flat_First.png)
+## FixedTex_Quad_Flat_Last
+![FixedTex_Quad_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_Quad_Flat_Last.png)
+## FixedTex_Quad_Smooth_First
+![FixedTex_Quad_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_Quad_Smooth_First.png)
+## FixedTex_Quad_Smooth_Last
+![FixedTex_Quad_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_Quad_Smooth_Last.png)
+## FixedTex_TriFan_Flat_First
+![FixedTex_TriFan_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_TriFan_Flat_First.png)
+## FixedTex_TriFan_Flat_Last
+![FixedTex_TriFan_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_TriFan_Flat_Last.png)
+## FixedTex_TriFan_Smooth_First
+![FixedTex_TriFan_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_TriFan_Smooth_First.png)
+## FixedTex_TriFan_Smooth_Last
+![FixedTex_TriFan_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_TriFan_Smooth_Last.png)
+## FixedTex_TriStrip_Flat_First
+![FixedTex_TriStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_TriStrip_Flat_First.png)
+## FixedTex_TriStrip_Flat_Last
+![FixedTex_TriStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_TriStrip_Flat_Last.png)
+## FixedTex_TriStrip_Smooth_First
+![FixedTex_TriStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_TriStrip_Smooth_First.png)
+## FixedTex_TriStrip_Smooth_Last
+![FixedTex_TriStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_TriStrip_Smooth_Last.png)
+## FixedTex_Tri_Flat_First
+![FixedTex_Tri_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_Tri_Flat_First.png)
+## FixedTex_Tri_Flat_Last
+![FixedTex_Tri_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_Tri_Flat_Last.png)
+## FixedTex_Tri_Smooth_First
+![FixedTex_Tri_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_Tri_Smooth_First.png)
+## FixedTex_Tri_Smooth_Last
+![FixedTex_Tri_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/FixedTex_Tri_Smooth_Last.png)
+## Fixed_Poly_Flat_First
+![Fixed_Poly_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_Poly_Flat_First.png)
+## Fixed_Poly_Flat_Last
+![Fixed_Poly_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_Poly_Flat_Last.png)
+## Fixed_Poly_Smooth_First
+![Fixed_Poly_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_Poly_Smooth_First.png)
+## Fixed_Poly_Smooth_Last
+![Fixed_Poly_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_Poly_Smooth_Last.png)
+## Fixed_QuadStrip_Flat_First
+![Fixed_QuadStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_QuadStrip_Flat_First.png)
+## Fixed_QuadStrip_Flat_Last
+![Fixed_QuadStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_QuadStrip_Flat_Last.png)
+## Fixed_QuadStrip_Smooth_First
+![Fixed_QuadStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_QuadStrip_Smooth_First.png)
+## Fixed_QuadStrip_Smooth_Last
+![Fixed_QuadStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_QuadStrip_Smooth_Last.png)
+## Fixed_Quad_Flat_First
+![Fixed_Quad_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_Quad_Flat_First.png)
+## Fixed_Quad_Flat_Last
+![Fixed_Quad_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_Quad_Flat_Last.png)
+## Fixed_Quad_Smooth_First
+![Fixed_Quad_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_Quad_Smooth_First.png)
+## Fixed_Quad_Smooth_Last
+![Fixed_Quad_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_Quad_Smooth_Last.png)
+## Fixed_TriFan_Flat_First
+![Fixed_TriFan_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_TriFan_Flat_First.png)
+## Fixed_TriFan_Flat_Last
+![Fixed_TriFan_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_TriFan_Flat_Last.png)
+## Fixed_TriFan_Smooth_First
+![Fixed_TriFan_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_TriFan_Smooth_First.png)
+## Fixed_TriFan_Smooth_Last
+![Fixed_TriFan_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_TriFan_Smooth_Last.png)
+## Fixed_TriStrip_Flat_First
+![Fixed_TriStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_TriStrip_Flat_First.png)
+## Fixed_TriStrip_Flat_Last
+![Fixed_TriStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_TriStrip_Flat_Last.png)
+## Fixed_TriStrip_Smooth_First
+![Fixed_TriStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_TriStrip_Smooth_First.png)
+## Fixed_TriStrip_Smooth_Last
+![Fixed_TriStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_TriStrip_Smooth_Last.png)
+## Fixed_Tri_Flat_First
+![Fixed_Tri_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_Tri_Flat_First.png)
+## Fixed_Tri_Flat_Last
+![Fixed_Tri_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_Tri_Flat_Last.png)
+## Fixed_Tri_Smooth_First
+![Fixed_Tri_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_Tri_Smooth_First.png)
+## Fixed_Tri_Smooth_Last
+![Fixed_Tri_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Fixed_Tri_Smooth_Last.png)
+## ProgTex_Poly_Flat_First
+![ProgTex_Poly_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_Poly_Flat_First.png)
+## ProgTex_Poly_Flat_Last
+![ProgTex_Poly_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_Poly_Flat_Last.png)
+## ProgTex_Poly_Smooth_First
+![ProgTex_Poly_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_Poly_Smooth_First.png)
+## ProgTex_Poly_Smooth_Last
+![ProgTex_Poly_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_Poly_Smooth_Last.png)
+## ProgTex_QuadStrip_Flat_First
+![ProgTex_QuadStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_QuadStrip_Flat_First.png)
+## ProgTex_QuadStrip_Flat_Last
+![ProgTex_QuadStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_QuadStrip_Flat_Last.png)
+## ProgTex_QuadStrip_Smooth_First
+![ProgTex_QuadStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_QuadStrip_Smooth_First.png)
+## ProgTex_QuadStrip_Smooth_Last
+![ProgTex_QuadStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_QuadStrip_Smooth_Last.png)
+## ProgTex_Quad_Flat_First
+![ProgTex_Quad_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_Quad_Flat_First.png)
+## ProgTex_Quad_Flat_Last
+![ProgTex_Quad_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_Quad_Flat_Last.png)
+## ProgTex_Quad_Smooth_First
+![ProgTex_Quad_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_Quad_Smooth_First.png)
+## ProgTex_Quad_Smooth_Last
+![ProgTex_Quad_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_Quad_Smooth_Last.png)
+## ProgTex_TriFan_Flat_First
+![ProgTex_TriFan_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_TriFan_Flat_First.png)
+## ProgTex_TriFan_Flat_Last
+![ProgTex_TriFan_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_TriFan_Flat_Last.png)
+## ProgTex_TriFan_Smooth_First
+![ProgTex_TriFan_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_TriFan_Smooth_First.png)
+## ProgTex_TriFan_Smooth_Last
+![ProgTex_TriFan_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_TriFan_Smooth_Last.png)
+## ProgTex_TriStrip_Flat_First
+![ProgTex_TriStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_TriStrip_Flat_First.png)
+## ProgTex_TriStrip_Flat_Last
+![ProgTex_TriStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_TriStrip_Flat_Last.png)
+## ProgTex_TriStrip_Smooth_First
+![ProgTex_TriStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_TriStrip_Smooth_First.png)
+## ProgTex_TriStrip_Smooth_Last
+![ProgTex_TriStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_TriStrip_Smooth_Last.png)
+## ProgTex_Tri_Flat_First
+![ProgTex_Tri_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_Tri_Flat_First.png)
+## ProgTex_Tri_Flat_Last
+![ProgTex_Tri_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_Tri_Flat_Last.png)
+## ProgTex_Tri_Smooth_First
+![ProgTex_Tri_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_Tri_Smooth_First.png)
+## ProgTex_Tri_Smooth_Last
+![ProgTex_Tri_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/ProgTex_Tri_Smooth_Last.png)
+## Prog_Poly_Flat_First
+![Prog_Poly_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_Poly_Flat_First.png)
+## Prog_Poly_Flat_Last
+![Prog_Poly_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_Poly_Flat_Last.png)
+## Prog_Poly_Smooth_First
+![Prog_Poly_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_Poly_Smooth_First.png)
+## Prog_Poly_Smooth_Last
+![Prog_Poly_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_Poly_Smooth_Last.png)
+## Prog_QuadStrip_Flat_First
+![Prog_QuadStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_QuadStrip_Flat_First.png)
+## Prog_QuadStrip_Flat_Last
+![Prog_QuadStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_QuadStrip_Flat_Last.png)
+## Prog_QuadStrip_Smooth_First
+![Prog_QuadStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_QuadStrip_Smooth_First.png)
+## Prog_QuadStrip_Smooth_Last
+![Prog_QuadStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_QuadStrip_Smooth_Last.png)
+## Prog_Quad_Flat_First
+![Prog_Quad_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_Quad_Flat_First.png)
+## Prog_Quad_Flat_Last
+![Prog_Quad_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_Quad_Flat_Last.png)
+## Prog_Quad_Smooth_First
+![Prog_Quad_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_Quad_Smooth_First.png)
+## Prog_Quad_Smooth_Last
+![Prog_Quad_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_Quad_Smooth_Last.png)
+## Prog_TriFan_Flat_First
+![Prog_TriFan_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_TriFan_Flat_First.png)
+## Prog_TriFan_Flat_Last
+![Prog_TriFan_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_TriFan_Flat_Last.png)
+## Prog_TriFan_Smooth_First
+![Prog_TriFan_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_TriFan_Smooth_First.png)
+## Prog_TriFan_Smooth_Last
+![Prog_TriFan_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_TriFan_Smooth_Last.png)
+## Prog_TriStrip_Flat_First
+![Prog_TriStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_TriStrip_Flat_First.png)
+## Prog_TriStrip_Flat_Last
+![Prog_TriStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_TriStrip_Flat_Last.png)
+## Prog_TriStrip_Smooth_First
+![Prog_TriStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_TriStrip_Smooth_First.png)
+## Prog_TriStrip_Smooth_Last
+![Prog_TriStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_TriStrip_Smooth_Last.png)
+## Prog_Tri_Flat_First
+![Prog_Tri_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_Tri_Flat_First.png)
+## Prog_Tri_Flat_Last
+![Prog_Tri_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_Tri_Flat_Last.png)
+## Prog_Tri_Smooth_First
+![Prog_Tri_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_Tri_Smooth_First.png)
+## Prog_Tri_Smooth_Last
+![Prog_Tri_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/Prog_Tri_Smooth_Last.png)
+## W_FixedTex_Poly_Flat_First
+![W_FixedTex_Poly_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_Poly_Flat_First.png)
+## W_FixedTex_Poly_Flat_Last
+![W_FixedTex_Poly_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_Poly_Flat_Last.png)
+## W_FixedTex_Poly_Smooth_First
+![W_FixedTex_Poly_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_Poly_Smooth_First.png)
+## W_FixedTex_Poly_Smooth_Last
+![W_FixedTex_Poly_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_Poly_Smooth_Last.png)
+## W_FixedTex_QuadStrip_Flat_First
+![W_FixedTex_QuadStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_QuadStrip_Flat_First.png)
+## W_FixedTex_QuadStrip_Flat_Last
+![W_FixedTex_QuadStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_QuadStrip_Flat_Last.png)
+## W_FixedTex_QuadStrip_Smooth_First
+![W_FixedTex_QuadStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_QuadStrip_Smooth_First.png)
+## W_FixedTex_QuadStrip_Smooth_Last
+![W_FixedTex_QuadStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_QuadStrip_Smooth_Last.png)
+## W_FixedTex_Quad_Flat_First
+![W_FixedTex_Quad_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_Quad_Flat_First.png)
+## W_FixedTex_Quad_Flat_Last
+![W_FixedTex_Quad_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_Quad_Flat_Last.png)
+## W_FixedTex_Quad_Smooth_First
+![W_FixedTex_Quad_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_Quad_Smooth_First.png)
+## W_FixedTex_Quad_Smooth_Last
+![W_FixedTex_Quad_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_Quad_Smooth_Last.png)
+## W_FixedTex_TriFan_Flat_First
+![W_FixedTex_TriFan_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_TriFan_Flat_First.png)
+## W_FixedTex_TriFan_Flat_Last
+![W_FixedTex_TriFan_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_TriFan_Flat_Last.png)
+## W_FixedTex_TriFan_Smooth_First
+![W_FixedTex_TriFan_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_TriFan_Smooth_First.png)
+## W_FixedTex_TriFan_Smooth_Last
+![W_FixedTex_TriFan_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_TriFan_Smooth_Last.png)
+## W_FixedTex_TriStrip_Flat_First
+![W_FixedTex_TriStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_TriStrip_Flat_First.png)
+## W_FixedTex_TriStrip_Flat_Last
+![W_FixedTex_TriStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_TriStrip_Flat_Last.png)
+## W_FixedTex_TriStrip_Smooth_First
+![W_FixedTex_TriStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_TriStrip_Smooth_First.png)
+## W_FixedTex_TriStrip_Smooth_Last
+![W_FixedTex_TriStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_TriStrip_Smooth_Last.png)
+## W_FixedTex_Tri_Flat_First
+![W_FixedTex_Tri_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_Tri_Flat_First.png)
+## W_FixedTex_Tri_Flat_Last
+![W_FixedTex_Tri_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_Tri_Flat_Last.png)
+## W_FixedTex_Tri_Smooth_First
+![W_FixedTex_Tri_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_Tri_Smooth_First.png)
+## W_FixedTex_Tri_Smooth_Last
+![W_FixedTex_Tri_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_FixedTex_Tri_Smooth_Last.png)
+## W_Fixed_Poly_Flat_First
+![W_Fixed_Poly_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_Poly_Flat_First.png)
+## W_Fixed_Poly_Flat_Last
+![W_Fixed_Poly_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_Poly_Flat_Last.png)
+## W_Fixed_Poly_Smooth_First
+![W_Fixed_Poly_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_Poly_Smooth_First.png)
+## W_Fixed_Poly_Smooth_Last
+![W_Fixed_Poly_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_Poly_Smooth_Last.png)
+## W_Fixed_QuadStrip_Flat_First
+![W_Fixed_QuadStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_QuadStrip_Flat_First.png)
+## W_Fixed_QuadStrip_Flat_Last
+![W_Fixed_QuadStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_QuadStrip_Flat_Last.png)
+## W_Fixed_QuadStrip_Smooth_First
+![W_Fixed_QuadStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_QuadStrip_Smooth_First.png)
+## W_Fixed_QuadStrip_Smooth_Last
+![W_Fixed_QuadStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_QuadStrip_Smooth_Last.png)
+## W_Fixed_Quad_Flat_First
+![W_Fixed_Quad_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_Quad_Flat_First.png)
+## W_Fixed_Quad_Flat_Last
+![W_Fixed_Quad_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_Quad_Flat_Last.png)
+## W_Fixed_Quad_Smooth_First
+![W_Fixed_Quad_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_Quad_Smooth_First.png)
+## W_Fixed_Quad_Smooth_Last
+![W_Fixed_Quad_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_Quad_Smooth_Last.png)
+## W_Fixed_TriFan_Flat_First
+![W_Fixed_TriFan_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_TriFan_Flat_First.png)
+## W_Fixed_TriFan_Flat_Last
+![W_Fixed_TriFan_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_TriFan_Flat_Last.png)
+## W_Fixed_TriFan_Smooth_First
+![W_Fixed_TriFan_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_TriFan_Smooth_First.png)
+## W_Fixed_TriFan_Smooth_Last
+![W_Fixed_TriFan_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_TriFan_Smooth_Last.png)
+## W_Fixed_TriStrip_Flat_First
+![W_Fixed_TriStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_TriStrip_Flat_First.png)
+## W_Fixed_TriStrip_Flat_Last
+![W_Fixed_TriStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_TriStrip_Flat_Last.png)
+## W_Fixed_TriStrip_Smooth_First
+![W_Fixed_TriStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_TriStrip_Smooth_First.png)
+## W_Fixed_TriStrip_Smooth_Last
+![W_Fixed_TriStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_TriStrip_Smooth_Last.png)
+## W_Fixed_Tri_Flat_First
+![W_Fixed_Tri_Flat_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_Tri_Flat_First.png)
+## W_Fixed_Tri_Flat_Last
+![W_Fixed_Tri_Flat_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_Tri_Flat_Last.png)
+## W_Fixed_Tri_Smooth_First
+![W_Fixed_Tri_Smooth_First.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_Tri_Smooth_First.png)
+## W_Fixed_Tri_Smooth_Last
+![W_Fixed_Tri_Smooth_Last.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Shade%20model/W_Fixed_Tri_Smooth_Last.png)

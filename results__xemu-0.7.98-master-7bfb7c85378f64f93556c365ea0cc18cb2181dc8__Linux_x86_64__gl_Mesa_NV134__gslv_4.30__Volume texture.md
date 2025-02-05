@@ -1,0 +1,34 @@
+Results - Volume texture
+===
+## A1R5G5B5
+![A1R5G5B5.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/A1R5G5B5.png)
+## A4R4G4B4
+![A4R4G4B4.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/A4R4G4B4.png)
+## A8B8G8R8
+![A8B8G8R8.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/A8B8G8R8.png)
+## A8R8G8B8
+![A8R8G8B8.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/A8R8G8B8.png)
+## A8Y8
+![A8Y8.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/A8Y8.png)
+## AY8
+![AY8.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/AY8.png)
+## B8G8R8A8
+![B8G8R8A8.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/B8G8R8A8.png)
+## DXT1
+![DXT1.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/DXT1.png)
+## G8B8
+![G8B8.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/G8B8.png)
+## R5G6B5
+![R5G6B5.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/R5G6B5.png)
+## R8B8
+![R8B8.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/R8B8.png)
+## R8G8B8A8
+![R8G8B8A8.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/R8G8B8A8.png)
+## SZ_Index8
+![SZ_Index8.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/SZ_Index8.png)
+## X1R5G5B5
+![X1R5G5B5.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/X1R5G5B5.png)
+## X8R8G8B8
+![X8R8G8B8.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/X8R8G8B8.png)
+## Y8
+![Y8.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.7.98-master-7bfb7c85378f64f93556c365ea0cc18cb2181dc8/Linux_x86_64/gl_Mesa_NV134/gslv_4.30/Volume%20texture/Y8.png)
