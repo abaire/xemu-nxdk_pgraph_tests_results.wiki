@@ -115,3 +115,26 @@ xemu-v0.7.134-x86_64.AppImage: ../hw/xbox/nv2a/pgraph.c:1000: pgraph_method: Ass
 xemu-v0.7.134-x86_64.AppImage: ../hw/xbox/nv2a/pgraph.c:1000: pgraph_method: Assertion `glGetError() == GL_NO_ERROR' failed.
 
 ```
+# Comparisons
+## Xbox_Hardware
+- [[Combiner|cmp_7ba8eced7ff512e0a45028c59cda5feb_Xbox_Hardware_Combiner]]
+
+- [[Fog|cmp_7ba8eced7ff512e0a45028c59cda5feb_Xbox_Hardware_Fog]]
+
+- [[SetVertexData|cmp_7ba8eced7ff512e0a45028c59cda5feb_Xbox_Hardware_SetVertexData]]
+
+- [[Texgen|cmp_7ba8eced7ff512e0a45028c59cda5feb_Xbox_Hardware_Texgen]]
+
+- [[Viewport|cmp_7ba8eced7ff512e0a45028c59cda5feb_Xbox_Hardware_Viewport]]
+
+- [[ZMinMaxControl|cmp_7ba8eced7ff512e0a45028c59cda5feb_Xbox_Hardware_ZMinMaxControl]]
+
+### Missing results
+* Antialiasing_tests : FramebufferNotModifiedBySurfaceState
+* Color_zeta_overlap : AdjacentWithAA
+* Color_zeta_overlap : ZetaIntoColor
+* Color_zeta_overlap : ZetaIntoColor_ZB
+* Stipple_tests : Alternating_Off
+* Stipple_tests : Border_Off
+* Stipple_tests : Zero_Off
+* Texture_signed_component_tests : txt_A8R8G8B8
