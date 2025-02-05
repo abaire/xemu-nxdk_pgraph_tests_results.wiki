@@ -1,6 +1,19 @@
-results/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Linux_x86_64/gl_Mesa_NV134/gslv_4.30
-===
-# Results
+
+# Machine info
+```
+xemu_version: 0.8.15
+xemu_branch: master
+xemu_commit: 86344a8543194f4e21d3777a382c608fc4fff4f2
+xemu_date: Mon Jan 27 01:51:20 UTC 2025
+xemu_settings_get_base_path: base path: /home/abaire/.local/share/xemu/xemu/
+xemu_settings_get_path: config path: /home/abaire/.local/share/xemu/xemu/xemu.toml
+CPU: Intel(R) Core(TM) i7-6700K CPU @ 4.00GHz
+OS_Version: Ubuntu 24.04.1 LTS
+GL_VENDOR: Mesa
+GL_RENDERER: NV134
+GL_VERSION: 4.3 (Core Profile) Mesa 24.2.8-1ubuntu1~24.04.1
+GL_SHADING_LANGUAGE_VERSION: 4.30
+```# Results
 - [[2D Lines|results__xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2__Linux_x86_64__gl_Mesa_NV134__gslv_4.30__2D Lines]]
 - [[3D primitive|results__xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2__Linux_x86_64__gl_Mesa_NV134__gslv_4.30__3D primitive]]
 - [[Antialiasing tests|results__xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2__Linux_x86_64__gl_Mesa_NV134__gslv_4.30__Antialiasing tests]]
@@ -103,21 +116,6 @@ xemu-v0.8.15-x86_64.AppImage: ../hw/xbox/nv2a/pgraph/gl/surface.c:538: pgraph_gl
 ```
 xemu-v0.8.15-x86_64.AppImage: ../hw/xbox/nv2a/pgraph/gl/display.c:395: pgraph_gl_sync: Assertion `glGetError() == GL_NO_ERROR' failed.
 
-```
-# Machine info
-```
-xemu_version: 0.8.15
-xemu_branch: master
-xemu_commit: 86344a8543194f4e21d3777a382c608fc4fff4f2
-xemu_date: Mon Jan 27 01:51:20 UTC 2025
-xemu_settings_get_base_path: base path: /home/abaire/.local/share/xemu/xemu/
-xemu_settings_get_path: config path: /home/abaire/.local/share/xemu/xemu/xemu.toml
-CPU: Intel(R) Core(TM) i7-6700K CPU @ 4.00GHz
-OS_Version: Ubuntu 24.04.1 LTS
-GL_VENDOR: Mesa
-GL_RENDERER: NV134
-GL_VERSION: 4.3 (Core Profile) Mesa 24.2.8-1ubuntu1~24.04.1
-GL_SHADING_LANGUAGE_VERSION: 4.30
 ```
 # Comparisons
 ## Xbox_Hardware
