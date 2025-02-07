@@ -2,9 +2,13 @@ Diffs - Texgen vs Xbox_Hardware
 ===
 ## Disabled-diff - 1.4618404748034663e-05
 ![Disabled-diff.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/compare-results/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Darwin_arm64/gl_Apple_Apple_M3_Max%3Agslv_4.10/Xbox__Xbox__DirectX__nv2a/Texgen/Disabled-diff.png)
+[Source](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Texgen/Disabled.png) [Golden](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main//Texgen/Disabled.png)
 ## EyeLinear-diff - 9.901003977574874e-06
 ![EyeLinear-diff.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/compare-results/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Darwin_arm64/gl_Apple_Apple_M3_Max%3Agslv_4.10/Xbox__Xbox__DirectX__nv2a/Texgen/EyeLinear-diff.png)
+[Source](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Texgen/EyeLinear.png) [Golden](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main//Texgen/EyeLinear.png)
 ## ObjectLinear-diff - 9.900690201902762e-06
 ![ObjectLinear-diff.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/compare-results/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Darwin_arm64/gl_Apple_Apple_M3_Max%3Agslv_4.10/Xbox__Xbox__DirectX__nv2a/Texgen/ObjectLinear-diff.png)
+[Source](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Texgen/ObjectLinear.png) [Golden](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main//Texgen/ObjectLinear.png)
 ## ReflectionMap-diff - 5.519852948054904e-07
 ![ReflectionMap-diff.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/compare-results/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Darwin_arm64/gl_Apple_Apple_M3_Max%3Agslv_4.10/Xbox__Xbox__DirectX__nv2a/Texgen/ReflectionMap-diff.png)
+[Source](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.8.15-master-86344a8543194f4e21d3777a382c608fc4fff4f2/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Texgen/ReflectionMap.png) [Golden](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main//Texgen/ReflectionMap.png)
